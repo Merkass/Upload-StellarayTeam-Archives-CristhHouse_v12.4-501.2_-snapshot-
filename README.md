@@ -2,7 +2,8 @@
 
 ![Version](https://img.shields.io/badge/version-12.4--501.2-blue)
 ![Minecraft](https://img.shields.io/badge/minecraft-1.19.1-green)
-![Status](https://img.shields.io/badge/status-tested-brightgreen)
+![Status](https://img.shields.io/badge/status-snapshot-brightgreen)
+![Tested](https://img.shields.io/badge/Tested-NotData-red)
 
 ## Description
 Advanced game restrictions datapack for Minecraft 1.19.1 that provides comprehensive control over player actions including gamemode restrictions, movement limitations, item management, and combat controls.
@@ -48,3 +49,4 @@ This datapack is provided as-is for educational and server management purposes.
 
 ## Support
 For issues or feature requests, please contact StellarayTeam.
+
