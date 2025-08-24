@@ -1,0 +1,1 @@
+execute as @a run function cristh_house:player_check
