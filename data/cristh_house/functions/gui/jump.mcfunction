@@ -1,0 +1,5 @@
+tellraw @s {"text":"§8▬▬▬ §bОграничение прыжков §8▬▬▬"}
+execute if score #jump_lock ch_enabled matches 1 run tellraw @s [{"text":"§7Статус: "},{"text":"§aВКЛ","color":"green","clickEvent":{"action":"run_command","value":"/function cristh_house:toggle/jump_off"},"hoverEvent":{"action":"show_text","contents":"§cНажмите для отключения"}}]
+execute if score #jump_lock ch_enabled matches 0 run tellraw @s [{"text":"§7Статус: "},{"text":"§cВЫКЛ","color":"red","clickEvent":{"action":"run_command","value":"/function cristh_house:toggle/jump_on"},"hoverEvent":{"action":"show_text","contents":"§aНажмите для включения"}}]
+tellraw @s {"text":"§7Описание: Блокирует возможность прыгать"}
+tellraw @s [{"text":"§f[","color":"white"},{"text":"←","color":"gray","clickEvent":{"action":"run_command","value":"/function cristh_house:gui/main"},"hoverEvent":{"action":"show_text","contents":"Назад"}},{"text":"] ","color":"white"},{"text":"Назад к главному меню","color":"gray"}]
